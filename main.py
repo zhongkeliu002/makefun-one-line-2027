@@ -10,6 +10,12 @@ at the end of 2027: the peak is a public market price, the wallet
 count is observable on-chain.
 
 Deterministic: standard library only, fixed text, no input, no network.
+
+Revision note: the wording was revisited so the forecast reads as one
+continuous judgement rather than two detached bets — the first half sets
+the market outcome, the second half names the on-chain behaviour that
+would have to be true for that outcome to make sense, and the stated
+probability applies to the combined picture.
 """
 
 import os
@@ -22,6 +28,9 @@ import os
 # second unrelated guess. "Funded" matters - empty wallets created
 # by scripts would not count, which keeps the adoption claim honest.
 
+# The sentence is deliberately kept in the first person with a single
+# probability: it is a judgement call, not a measurement, so hedging it
+# twice would blur how much conviction the line actually carries.
 ENTRY = (
     "I estimate a 55% chance Bitcoin peaks above $180,000 before July 2027, "
     "and that AI agents will hold over 1 million funded on-chain Bitcoin "
